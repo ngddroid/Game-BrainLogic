@@ -1,0 +1,28 @@
+/* Brain Logic: Mind Vault — legal pages, styled like the game (neon vault, glass cards). */
+@font-face { font-family: "Russo"; src: url("../fonts/orbitron.ttf"); font-weight: 400 900; }
+@font-face { font-family: "Exo"; src: url("../fonts/chakrapetch_semibold.ttf"); font-weight: 400 600; }
+@font-face { font-family: "Exo"; src: url("../fonts/chakrapetch_bold.ttf"); font-weight: 700 900; }
+:root { --bg1:#04070f; --bg2:#08101f; --panel:rgba(10,20,36,.92); --cyan:#00e5ff; --pink:#7c8cff; --gold:#ffc83d; --text:#eaf6ff; --dim:#7f93ad; --line:#1c3550; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg1); }
+body { font-family: "Exo", sans-serif; color: var(--text); font-size: 16px; line-height: 1.6;
+  background: radial-gradient(circle at 50% 30%, rgba(0,229,255,.08), transparent 60%), linear-gradient(180deg, var(--bg1), var(--bg2)); min-height: 100vh; padding: 8px 16px 40px; }
+.hero { text-align: center; padding: 18px 0 8px; }
+.hero svg { width: 92px; height: 92px; filter: drop-shadow(0 0 18px rgba(34,227,240,.6)); }
+h1 { font-family: "Russo", sans-serif; font-weight: 900; font-size: 22px; letter-spacing: 2px; margin: 10px 0 4px; color: var(--cyan);
+  text-shadow: 0 0 16px rgba(0,229,255,.6); }
+.sub { color: var(--dim); font-family: "Exo"; font-weight: 700; font-size: 12px; letter-spacing: 4px; }
+.date { color: var(--dim); font-size: 13px; margin-top: 4px; }
+.card { background: var(--panel); border: 1px solid var(--line); padding: 16px 18px; margin: 14px 0; position: relative;
+  clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px); }
+.card::before { content: ""; position: absolute; left: 6px; top: 6px; width: 16px; height: 16px; border-left: 2px solid var(--cyan); border-top: 2px solid var(--cyan); }
+.card h2 { font-family: "Russo", sans-serif; font-weight: 800; font-size: 14px; letter-spacing: 1px; margin: 0 0 6px; color: var(--text); display: flex; align-items: center; gap: 10px; text-transform: uppercase; }
+.card h2 .n { display: inline-flex; width: 28px; height: 28px; border-radius: 9px; align-items: center; justify-content: center; font-size: 14px;
+  background: var(--cyan); color: #021016; clip-path: polygon(6px 0, 100% 0, 100% calc(100% - 6px), calc(100% - 6px) 100%, 0 100%, 0 6px); }
+.card p, .card li { color: #dfe3ff; margin: 6px 0; }
+.card ul { padding-left: 20px; margin: 6px 0; }
+.hl { border-color: rgba(0,229,255,.55); }
+.hl h2 { color: var(--cyan); }
+.tag { display:inline-block; font-family:"Exo"; font-weight:700; letter-spacing:2px; font-size:11px; padding:4px 10px; margin:2px 4px 2px 0;
+  border:1px solid var(--cyan); color:var(--cyan); }
+.foot { text-align:center; color: var(--dim); font-size: 12px; margin-top: 22px; }

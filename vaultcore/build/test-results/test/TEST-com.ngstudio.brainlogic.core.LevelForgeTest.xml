@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ngstudio.brainlogic.core.LevelForgeTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-29T09:41:51.713Z" hostname="viveks-MacBook-Air.local" time="2.507">
+  <properties/>
+  <testcase name="difficultyCurveIsStrict" classname="com.ngstudio.brainlogic.core.LevelForgeTest" time="0.003"/>
+  <testcase name="allTenThousandLevels" classname="com.ngstudio.brainlogic.core.LevelForgeTest" time="2.121"/>
+  <testcase name="deterministic" classname="com.ngstudio.brainlogic.core.LevelForgeTest" time="0.005"/>
+  <testcase name="tutorialLevelsCannotBeLost" classname="com.ngstudio.brainlogic.core.LevelForgeTest" time="0.0"/>
+  <testcase name="everyModeAndModifierAppears" classname="com.ngstudio.brainlogic.core.LevelForgeTest" time="0.376"/>
+  <system-out><![CDATA[forge: 10,000 levels in 2119 ms; below band 0, easier than band 212
+modes: number=1581, letter=1236, echo=1337, shuffle=1235, flash=1101, glyph=1210, count=1220, spin=1082, color=1338, sum=1381
+boards: 4=230, 6=456, 8=2242, 9=2660, 12=3941, 16=2544, 20=648
+audit -> /Volumes/Work/Raj/Android/BrainLogic/vaultcore/build/levels_audit.csv
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

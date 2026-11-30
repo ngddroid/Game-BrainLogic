@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ngstudio.brainlogic.core.VaultRunTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-29T09:41:54.572Z" hostname="viveks-MacBook-Air.local" time="0.016">
+  <properties/>
+  <testcase name="guidedLevelsCannotBeLost" classname="com.ngstudio.brainlogic.core.VaultRunTest" time="0.001"/>
+  <testcase name="shieldAbsorbsAMiss" classname="com.ngstudio.brainlogic.core.VaultRunTest" time="0.001"/>
+  <testcase name="clumsyPlayerLosesRealLevels" classname="com.ngstudio.brainlogic.core.VaultRunTest" time="0.001"/>
+  <testcase name="idlePlayerTimesOut" classname="com.ngstudio.brainlogic.core.VaultRunTest" time="0.0"/>
+  <testcase name="perfectPlayerWinsEverything" classname="com.ngstudio.brainlogic.core.VaultRunTest" time="0.01"/>
+  <testcase name="dailyBlitzPracticeArePlayable" classname="com.ngstudio.brainlogic.core.VaultRunTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

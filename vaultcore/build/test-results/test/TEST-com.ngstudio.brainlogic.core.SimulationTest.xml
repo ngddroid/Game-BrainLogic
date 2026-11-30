@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.ngstudio.brainlogic.core.SimulationTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-29T09:41:54.221Z" hostname="viveks-MacBook-Air.local" time="0.35">
+  <properties/>
+  <testcase name="economyPacing" classname="com.ngstudio.brainlogic.core.SimulationTest" time="0.043"/>
+  <testcase name="exportGlyphs" classname="com.ngstudio.brainlogic.core.SimulationTest" time="0.007"/>
+  <testcase name="achievementsAreUnique" classname="com.ngstudio.brainlogic.core.SimulationTest" time="0.002"/>
+  <testcase name="monteCarloBands" classname="com.ngstudio.brainlogic.core.SimulationTest" time="0.298"/>
+  <system-out><![CDATA[economy: first skin at L10, first theme at L30
+monte carlo: 412 levels x 300 runs, worst skilled 0.82
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

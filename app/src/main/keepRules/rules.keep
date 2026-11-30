@@ -1,0 +1,10 @@
+# Brain Logic release shrinking.
+# With AGP 9's packageScope, R8 may move a Kotlin multifile-facade part (CollectionsKt__*Kt and similar) out of its
+# package while the package-private class it extends stays put, which crashes at launch with IllegalAccessError.
+-keep,allowoptimization,allowshrinking class kotlin.**Kt__**
+
+# Godot calls the bridge plugin's @UsedByGodot methods by reflection (by name), so keep them.
+-keep class com.ngstudio.brainlogic.godot.VaultBridge { *; }
+-keepclassmembers class * extends org.godotengine.godot.plugin.GodotPlugin {
+    @org.godotengine.godot.plugin.UsedByGodot <methods>;
+}
